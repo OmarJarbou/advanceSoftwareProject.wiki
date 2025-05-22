@@ -237,4 +237,5 @@ IMPORTANT: We exported the database and added it to our github repo.
 All endpoints documented and tested in Postman.
 
 🧪 [Postman Collection](nodejs-advanceSW-api.postman_collection.json)  
+🧪 [Postman URL](https://www.postman.com/advancesoftware/workspace/advance-software-workspace)
 🧾 Each feature in this Wiki has a matching folder in Postman.
